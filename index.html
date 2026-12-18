@@ -166,8 +166,8 @@ section{padding:72px 0}
   <div class="wrap">
     <h2>Testimony</h2>
     <div class="wit">
-      <div class="w"><div class="who"><b>His mother</b><span>Lead prosecutor</span></div><div><blockquote>"I was there in 1981. I have photos. I have the hospital bill. I have been waiting four years for this."</blockquote></div></div>
-      <div class="w"><div class="who"><b>Rita</b><span>Character witness · his wife</span></div><div><blockquote>"He claims he's getting younger. Babies sleep quietly. I rest my case."</blockquote><p class="cross"><b>On cross-examination:</b> "He says he's 36. At 2am, he sounds 70."</p></div></div>
+      <div class="w"><div class="who"><b>Samay</b><span>Lead prosecutor · Time itself</span></div><div><blockquote>"Main Samay hoon. I have witnessed the rise and fall of empires, the war at Kurukshetra, and this man claiming to be 36. Only one of these was unbelievable."</blockquote></div></div>
+      <div class="w"><div class="who"><b>Rita</b><span>Character witness · his wife</span></div><div><blockquote>"He says he's getting younger. Every year the snoring gets louder. By 30 he'll be a leaf blower."</blockquote><p class="cross"><b>On cross-examination:</b> "He says he's 36. At 2am, he sounds 70."</p></div></div>
       <div class="w"><div class="who"><b>The knee sleeves</b><span>Expert witness · running division</span></div><div><blockquote>"We do the heavy lifting on every East River run. He gets the medal. We get no credit. We're requesting hazard pay."</blockquote></div></div>
       <div class="w"><div class="who"><b>His barber</b><span>Witness for the prosecution</span></div><div><blockquote>"I've watched the evidence disappear, one appointment at a time."</blockquote></div></div>
     </div>
@@ -316,7 +316,7 @@ const tl=[[2022,41,40,'the declaration'],[2023,42,39,''],[2024,43,38,''],[2025,4
 $('rows').innerHTML=tl.map(([y,a,c,n])=>`<div class="row"><span class="yr">${y}</span><div class="bars"><div class="bar a" style="width:${a/46*100}%">${a}</div><div class="bar c" style="width:${c/46*100}%">"${c}"${n?' · '+n:''}</div></div></div>`).join('');
 
 // credits
-const cast=[['The defendant','Vish as Benjamin Nair','age disputed'],['Lead prosecutor','His mother','has receipts'],['Counsel for the defense','Denial, Esq.','never lost an argument with himself'],['Presiding','The Honorable Calendar','unmoved'],['Expert witness','The knee sleeves','running division'],['Character witness','Rita','has not had a quiet night since the wedding'],['Witness for the prosecution','His barber','increasingly underemployed'],['The jury','You','see summons below']];
+const cast=[['The defendant','Vish as Benjamin Nair','age disputed'],['Lead prosecutor','Samay','has counted every birthday since the dawn of creation, correctly'],['Counsel for the defense','Denial, Esq.','never lost an argument with himself'],['Presiding','The Honorable Calendar','unmoved'],['Expert witness','The knee sleeves','running division'],['Character witness','Rita','has not had a quiet night since the wedding'],['Witness for the prosecution','His barber','increasingly underemployed'],['The jury','You','see summons below']];
 $('credits').innerHTML=cast.map(([r,n,x])=>`<div><span>${r}</span><b>${n}</b> <i>· ${x}</i></div>`).join('');
 
 // jury (Supabase)
